@@ -1,0 +1,62 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+thead {
+    background-color: #009879;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f3f3f3;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+    transition: 0.3s;
+}
+ button{
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+        margin-left: 200px;
+    margin-top: -3px;
+        width: 143px;
+}
+button:hover {
+    background-color: #2980b9;
+}
+.table {
+    display: flex;
+    flex-wrap: wrap;
+}
+.table > div{
+    gap: 20px;
+}
+#search_input,#company_input{
+    width: 300px; 
+    padding: 10px; 
+    border-radius: 6px;
+    border: 1px solid #ccc; 
+}
+.get_data{
+    width: 350px;
+}    
+.input{
+    padding: 2px 61px;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Base Sheet</title>
+    <link rel="stylesheet" href="css/data_base.css">
+    <script src="js/data_base.js"></script>
+    <script src="js/data.js"></script>
+</head>
+
+<body>
+         <div class="data_base">
+                <div class="table">
+                     <div class="input">
+            <input type="text" id="search_input" placeholder="Search by Name" onkeyup="filter_data_name()">
+        </div>
+          <div class="input">
+            <input type="text" id="company_input" placeholder="Company Name" onkeyup="filter_data_company()">
+        </div>
+         
+        <div class="get_data">
+                <!-- <button onclick="get_data()"> Get Data</button> -->
+                <a href="dash.html"><button>Enter Detail</button></a>
+            </div>
+            </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                 <th>SI.NO</th>
+                                 <th>User Name:</th>
+                                 <th>Company Name</th>
+                                 <th>Date From</th>
+                                 <th>Date To</th>
+                                 <th>Product</th>
+                            </tr>
+                            
+                        </thead>
+                        <tbody id="table_body">
+
+                            </tbody>
+                        
+                    </table>
+                   
+
+                
+            
+        </div>
+</body>
+</html>
